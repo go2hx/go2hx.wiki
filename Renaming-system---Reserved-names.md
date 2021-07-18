@@ -75,7 +75,7 @@ final reservedClassNames = [
 	"Pointer",
 ];
 ```
-### Reserved
+### Special
 ```
 __toInterface__
 __blank__ (at start)
