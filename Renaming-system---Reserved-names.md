@@ -76,18 +76,20 @@ final reservedClassNames = [
 ];
 ```
 ### Reserved
-* __toInterface__
-* __blank__ (at start)
-* __init__
-* __copy__
-* __underlying__
-* __tmp__
-* __block__
-* __extension (at end)
-* __t__
-* __elem__
+```
+__toInterface__
+__blank__ (at start)
+__init__
+__copy__
+__underlying__
+__tmp__
+__block__
+__extension (at end)
+__t__
+__elem__
 
-* __postDec
-* __postInc
-* __get
-* __set
+__postDec
+__postInc
+__get
+__set
+```
