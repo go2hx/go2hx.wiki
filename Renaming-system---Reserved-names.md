@@ -1,6 +1,6 @@
 # Intro
 
-go2hx using a somewhat sophisicated renaming system to turn Go styled identifiers into Haxe style and comply with the spec. The major reason for the diffrence in naming is how Go does [export identifiers](https://golang.org/ref/spec#Exported_identifiers) with upper case titles. Haxe uses conventional public/private and static keywords to handle access.
+go2hx uses a somewhat sophisticated renaming system to turn Go styled identifiers into Haxe style and comply with the spec. The major reason for the difference in naming is how Go does [export identifiers](https://golang.org/ref/spec#Exported_identifiers) with upper case titles. Haxe uses conventional public/private and static keywords to handle access.
 
 Reserved names when found by the compiler are replaced.
 
