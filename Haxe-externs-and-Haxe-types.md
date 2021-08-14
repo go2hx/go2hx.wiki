@@ -34,7 +34,7 @@ function data(i:GoInt) {
 
 ## Haxe type mapping
 
-* Numbers x -> Gox ex: ``int`` -> ``GoInt``, ``uint8`` -> ``GoUInt8``
+* Numbers x -> Go(x) ex: ``int`` -> ``GoInt``, ``uint8`` -> ``GoUInt8``
 * ``[]int`` ->  `` Slice<Int> ``
 * ``map[string][int]`` -> ``GoMap<String,Int>``
 * ``[2]int`` -> ``GoArray<Int>``
