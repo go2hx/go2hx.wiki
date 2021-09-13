@@ -1,1 +1,1 @@
-TODO
+Add the ``-test`` flag when running go2hx in the terminal, the default target is interp but can be overriden with [Target flags](https://github.com/go2hx/go2hx/wiki/Targets)
